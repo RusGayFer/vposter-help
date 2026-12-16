@@ -99,3 +99,4 @@
 ## Разработчикам
 
 * [API](razrabotchikam/api.md)
+* [MCP](razrabotchikam/mcp.md)
