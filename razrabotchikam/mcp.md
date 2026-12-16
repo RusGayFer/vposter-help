@@ -15,9 +15,10 @@
 
 ```
 https://vposter.ru/api/mcp
-
-Транспорт: Streamable HTTP
-Авторизация: заголовок Authorization: Bearer ВАШ_КЛЮЧ
 ```
+
+**Транспорт:** `Streamable HTTP`
+
+**Авторизация:** заголовок `Authorization: Bearer ВАШ_КЛЮЧ`
 
 MCP-сервер подключается к [API](api.md) сервиса.
